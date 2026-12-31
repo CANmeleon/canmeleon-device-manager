@@ -1,11 +1,11 @@
 {
-  "version": "0.10.5",
-  "tag": "CDM-0.10.5",
+  "version": "0.10.6",
+  "tag": "CDM-0.10.6",
   "cli_schema": 1,
-  "size": 97945295,
-  "sha256": "4a024161fcb15c47d3e60af60aba8f96eba4813a60c3b74d2d837787201ede36",
+  "size": 97379912,
+  "sha256": "942e5f676a541810426e8fe384fac2b6b5d69c027d23207b530c9738fe7a9d23",
   "urls": [
-    "https://gitee.com/canmeleon/canmeleon-device-manager/releases/download/CDM-0.10.5/CANmeleon-device-manager-win64.zip",
-    "https://github.com/CANmeleon/canmeleon-device-manager/releases/download/CDM-0.10.5/CANmeleon-device-manager-win64.zip"
+    "https://gitee.com/canmeleon/canmeleon-device-manager/releases/download/CDM-0.10.6/CANmeleon-device-manager-win64.zip",
+    "https://github.com/CANmeleon/canmeleon-device-manager/releases/download/CDM-0.10.6/CANmeleon-device-manager-win64.zip"
   ]
 }
